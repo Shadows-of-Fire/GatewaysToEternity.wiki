@@ -1,0 +1,1 @@
+Hi. If you're here, you're probably looking for the Gateways JSON Schema, which is available [here](https://gist.github.com/Shadows-of-Fire/a45a2742b7a0842c50738d3df3ce8148).
